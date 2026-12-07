@@ -1,0 +1,159 @@
+{
+  "subjectId": "2026-2027-cse-s3-python",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Introduction to Python Programming",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Control Structures and Functions",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Lists, Tuples, Sets and Dictionaries",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Object-Oriented Programming",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: File Handling and Python Applications",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-python-introduction-md",
+      "title": "Python Introduction",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/python-introduction.md",
+      "description": "Lecture note: what Python is, how to run code and the basics of syntax."
+    },
+    {
+      "id": "modules-module-1-variables-and-data-types-md",
+      "title": "Variables and Data Types",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/variables-and-data-types.md",
+      "description": "Lecture note on names, built-in types and type conversion."
+    },
+    {
+      "id": "sample-programs-control-structures-py",
+      "title": "Control Structure Examples",
+      "category": "sample-programs",
+      "moduleId": "module-2",
+      "fileType": "py",
+      "path": "sample-programs/control-structures.py",
+      "description": "if/elif/else, for and while loops with break and continue."
+    },
+    {
+      "id": "sample-programs-functions-and-collections-py",
+      "title": "Functions and Collections",
+      "category": "sample-programs",
+      "moduleId": "module-3",
+      "fileType": "py",
+      "path": "sample-programs/functions-and-collections.py",
+      "description": "Defining functions and using lists, tuples, sets and dictionaries."
+    },
+    {
+      "id": "sample-programs-oop-examples-py",
+      "title": "Object-Oriented Programming Examples",
+      "category": "sample-programs",
+      "moduleId": "module-4",
+      "fileType": "py",
+      "path": "sample-programs/oop-examples.py",
+      "description": "A class with encapsulation, inheritance and method overriding."
+    },
+    {
+      "id": "assignments-assignment-1-md",
+      "title": "Sample Assignment 1",
+      "category": "assignments",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "assignments/assignment-1.md",
+      "description": "Short written assignment on the first modules of Python Programming."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Python Programming."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

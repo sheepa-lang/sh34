@@ -1,0 +1,73 @@
+{
+  "id": "2026-2027-cse-s5-dbms",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-CS501",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "Demonstration Scheme",
+  "description": "An introductory and intermediate course covering database concepts, relational database models, SQL, database design, normalization, transaction management and database applications.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Database Systems",
+      "description": "Demonstration module covering database concepts and related topics.",
+      "topics": [
+        "Database concepts",
+        "DBMS architecture",
+        "Data independence",
+        "ER modelling basics"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Relational Data Model and SQL",
+      "description": "Demonstration module covering relations and keys and related topics.",
+      "topics": [
+        "Relations and keys",
+        "Relational algebra",
+        "DDL and DML",
+        "Joins and aggregates"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Database Design and Normalization",
+      "description": "Demonstration module covering functional dependencies and related topics.",
+      "topics": [
+        "Functional dependencies",
+        "1NF, 2NF, 3NF and BCNF",
+        "Decomposition"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Transaction Management and Concurrency Control",
+      "description": "Demonstration module covering ACID properties and related topics.",
+      "topics": [
+        "ACID properties",
+        "Schedules and serializability",
+        "Locking",
+        "Recovery"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Database Security and Advanced Database Concepts",
+      "description": "Demonstration module covering access control and related topics.",
+      "topics": [
+        "Access control",
+        "SQL injection",
+        "NoSQL overview",
+        "Distributed databases"
+      ]
+    }
+  ]
+}

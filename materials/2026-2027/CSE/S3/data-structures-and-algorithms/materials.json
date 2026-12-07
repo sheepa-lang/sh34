@@ -1,0 +1,168 @@
+{
+  "subjectId": "2026-2027-cse-s3-dsa",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Introduction to Data Structures",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Arrays, Linked Lists, Stacks and Queues",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Trees and Binary Search Trees",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Graphs and Graph Algorithms",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: Searching, Sorting and Algorithm Analysis",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-introduction-to-data-structures-md",
+      "title": "Introduction to Data Structures",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/introduction-to-data-structures.md",
+      "description": "Lecture note: why data structures matter and how they are classified."
+    },
+    {
+      "id": "modules-module-2-arrays-and-linked-lists-md",
+      "title": "Arrays and Linked Lists Notes",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/arrays-and-linked-lists.md",
+      "description": "Comparison of arrays and singly linked lists with typical operation costs."
+    },
+    {
+      "id": "sample-programs-stack-c",
+      "title": "Stack Implementation in C",
+      "category": "sample-programs",
+      "moduleId": "module-2",
+      "fileType": "c",
+      "path": "sample-programs/stack.c",
+      "description": "Array-based stack with push, pop and display, including overflow and underflow checks."
+    },
+    {
+      "id": "sample-programs-queue-c",
+      "title": "Queue Implementation in C",
+      "category": "sample-programs",
+      "moduleId": "module-2",
+      "fileType": "c",
+      "path": "sample-programs/queue.c",
+      "description": "Circular queue using an array, with enqueue, dequeue and display."
+    },
+    {
+      "id": "sample-programs-sorting-c",
+      "title": "Sorting Algorithm Examples",
+      "category": "sample-programs",
+      "moduleId": "module-5",
+      "fileType": "c",
+      "path": "sample-programs/sorting.c",
+      "description": "Bubble sort and insertion sort on an integer array."
+    },
+    {
+      "id": "question-papers-algorithm-practice-exercises-md",
+      "title": "Algorithm Practice Exercises",
+      "category": "internal-exams",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "question-papers/algorithm-practice-exercises.md",
+      "description": "Practice exercises on analysis, searching and sorting. No answer key."
+    },
+    {
+      "id": "assignments-assignment-1-md",
+      "title": "Sample Assignment 1",
+      "category": "assignments",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "assignments/assignment-1.md",
+      "description": "Short written assignment on the first modules of Data Structures and Algorithms."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Data Structures and Algorithms."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

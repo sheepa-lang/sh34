@@ -1,0 +1,168 @@
+{
+  "subjectId": "2025-2026-cse-s5-cn",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Introduction to Computer Networks",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Physical and Data Link Layers",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Network Layer and Routing",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Transport Layer",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: Application Layer and Network Security",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-network-fundamentals-md",
+      "title": "Network Fundamentals",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/network-fundamentals.md",
+      "description": "Lecture note on network types, topologies and performance terms."
+    },
+    {
+      "id": "modules-module-1-osi-model-summary-md",
+      "title": "OSI Model Summary",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/osi-model-summary.md",
+      "description": "The seven layers with function and example protocols."
+    },
+    {
+      "id": "modules-module-4-tcp-ip-concepts-md",
+      "title": "TCP/IP Concepts",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/tcp-ip-concepts.md",
+      "description": "The four-layer TCP/IP model, TCP vs UDP and the three-way handshake."
+    },
+    {
+      "id": "modules-module-3-routing-introduction-md",
+      "title": "Routing Introduction",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/routing-introduction.md",
+      "description": "IP addressing, subnetting and distance-vector vs link-state routing."
+    },
+    {
+      "id": "question-papers-networking-practice-questions-md",
+      "title": "Networking Practice Questions",
+      "category": "internal-exams",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "question-papers/networking-practice-questions.md",
+      "description": "Practice questions across all modules. No answer key."
+    },
+    {
+      "id": "sample-programs-subnet-calculator-py",
+      "title": "Subnet Calculator",
+      "category": "sample-programs",
+      "moduleId": "module-3",
+      "fileType": "py",
+      "path": "sample-programs/subnet-calculator.py",
+      "description": "Uses the standard ipaddress module to show network details for a CIDR block."
+    },
+    {
+      "id": "assignments-assignment-1-md",
+      "title": "Sample Assignment 1",
+      "category": "assignments",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "assignments/assignment-1.md",
+      "description": "Short written assignment on the first modules of Computer Networks."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Computer Networks."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

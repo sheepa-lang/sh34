@@ -1,0 +1,150 @@
+{
+  "subjectId": "2026-2027-cse-s5-dbms",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Introduction to Database Systems",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Relational Data Model and SQL",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Database Design and Normalization",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Transaction Management and Concurrency Control",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: Database Security and Advanced Database Concepts",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-introduction-to-database-systems-md",
+      "title": "Introduction to Database Systems",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/introduction-to-database-systems.md",
+      "description": "Lecture note: what a DBMS is, why it is used and how it is structured."
+    },
+    {
+      "id": "sample-programs-basic-sql-examples-sql",
+      "title": "Basic SQL Examples",
+      "category": "sample-programs",
+      "moduleId": "module-2",
+      "fileType": "sql",
+      "path": "sample-programs/basic-sql-examples.sql",
+      "description": "Runnable SQL covering CREATE, INSERT, SELECT, JOIN and GROUP BY on a small library schema."
+    },
+    {
+      "id": "modules-module-2-relational-model-summary-md",
+      "title": "Relational Model Summary",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/relational-model-summary.md",
+      "description": "One-page summary of relations, keys and integrity constraints."
+    },
+    {
+      "id": "assignments-database-assignment-1-md",
+      "title": "Sample Database Assignment",
+      "category": "assignments",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "assignments/database-assignment-1.md",
+      "description": "Design and query a small database for a library or clinic."
+    },
+    {
+      "id": "question-papers-sql-practice-questions-md",
+      "title": "SQL Practice Questions",
+      "category": "internal-exams",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "question-papers/sql-practice-questions.md",
+      "description": "Practice questions in internal-test style. No answer key is provided."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Database Management Systems."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

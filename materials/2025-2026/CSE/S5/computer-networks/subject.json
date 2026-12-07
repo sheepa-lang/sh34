@@ -1,0 +1,75 @@
+{
+  "id": "2025-2026-cse-s5-cn",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Computer Networks",
+  "subjectCode": "DEMO-CS503",
+  "academicYear": "2025-2026",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "Demonstration Scheme",
+  "description": "This course introduces computer networking concepts, network architectures, communication protocols, the OSI and TCP/IP models, routing and network security.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Computer Networks",
+      "description": "Demonstration module covering network types and related topics.",
+      "topics": [
+        "Network types",
+        "Topologies",
+        "Layered models",
+        "OSI and TCP/IP"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Physical and Data Link Layers",
+      "description": "Demonstration module covering transmission media and related topics.",
+      "topics": [
+        "Transmission media",
+        "Framing",
+        "Error detection",
+        "MAC protocols",
+        "Ethernet"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Network Layer and Routing",
+      "description": "Demonstration module covering IP addressing and related topics.",
+      "topics": [
+        "IP addressing",
+        "Subnetting",
+        "Routing algorithms",
+        "ICMP"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Transport Layer",
+      "description": "Demonstration module covering TCP and UDP and related topics.",
+      "topics": [
+        "TCP and UDP",
+        "Connection management",
+        "Flow and congestion control"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Application Layer and Network Security",
+      "description": "Demonstration module covering HTTP and related topics.",
+      "topics": [
+        "HTTP",
+        "DNS",
+        "Email",
+        "Cryptography basics",
+        "Firewalls"
+      ]
+    }
+  ]
+}

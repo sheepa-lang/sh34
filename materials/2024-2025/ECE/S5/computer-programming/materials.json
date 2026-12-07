@@ -1,0 +1,177 @@
+{
+  "subjectId": "2024-2025-ece-s5-cp",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Programming Fundamentals",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Control Structures",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Functions and Modular Programming",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Arrays and Strings",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: Practical Programming Applications",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-programming-fundamentals-md",
+      "title": "Programming Fundamentals",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/programming-fundamentals.md",
+      "description": "Lecture note on program structure, compilation and basic output."
+    },
+    {
+      "id": "modules-module-1-variables-and-operators-md",
+      "title": "Variables and Operators",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/variables-and-operators.md",
+      "description": "Data types and operator precedence in C."
+    },
+    {
+      "id": "modules-module-3-functions-md",
+      "title": "Functions",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/functions.md",
+      "description": "Declaring, defining and calling functions in C."
+    },
+    {
+      "id": "sample-programs-functions-demo-c",
+      "title": "Functions Demonstration",
+      "category": "sample-programs",
+      "moduleId": "module-3",
+      "fileType": "c",
+      "path": "sample-programs/functions-demo.c",
+      "description": "Functions, pass-by-value vs pointers and recursion."
+    },
+    {
+      "id": "modules-module-4-arrays-and-strings-md",
+      "title": "Arrays and Strings",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/arrays-and-strings.md",
+      "description": "One-dimensional arrays, 2-D arrays and C strings."
+    },
+    {
+      "id": "sample-programs-arrays-strings-c",
+      "title": "Arrays and Strings Program",
+      "category": "sample-programs",
+      "moduleId": "module-4",
+      "fileType": "c",
+      "path": "sample-programs/arrays-strings.c",
+      "description": "Average of an array, string length and string reversal."
+    },
+    {
+      "id": "question-papers-practical-programming-exercises-md",
+      "title": "Practical Programming Exercises",
+      "category": "internal-exams",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "question-papers/practical-programming-exercises.md",
+      "description": "Hands-on exercises for the lab. No answer key."
+    },
+    {
+      "id": "assignments-assignment-1-md",
+      "title": "Sample Assignment 1",
+      "category": "assignments",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "assignments/assignment-1.md",
+      "description": "Short written assignment on the first modules of Computer Programming."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Computer Programming."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

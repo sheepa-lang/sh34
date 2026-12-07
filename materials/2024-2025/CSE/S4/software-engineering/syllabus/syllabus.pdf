@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 911 >>
+stream
+BT
+/F1 16 Tf
+50 780 Td
+18 TL
+(Syllabus: Software Engineering \(DEMO-CS404\)) Tj T*
+/F1 11 Tf
+(DEMONSTRATION MATERIAL - not an official or university-approved syllabus.) Tj T*
+() Tj T*
+(2024-2025 | CSE | S4 | Demonstration Scheme) Tj T*
+() Tj T*
+(Module 1: Introduction to Software Engineering) Tj T*
+(   Topics: software crisis, engineering principles, professional ethics.) Tj T*
+(Module 2: Software Development Life Cycle Models) Tj T*
+(   Topics: waterfall, incremental, spiral, agile and Scrum.) Tj T*
+(Module 3: Requirements Analysis and Specification) Tj T*
+(   Topics: elicitation, SRS, use cases, validation.) Tj T*
+(Module 4: Software Design and Testing) Tj T*
+(   Topics: design principles, UML overview, testing levels and techniques.) Tj T*
+(Module 5: Software Maintenance and Project Management) Tj T*
+(   Topics: maintenance types, estimation, scheduling, risk, configuration management.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1273
+%%EOF

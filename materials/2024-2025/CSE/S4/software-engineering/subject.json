@@ -1,0 +1,73 @@
+{
+  "id": "2024-2025-cse-s4-se",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Software Engineering",
+  "subjectCode": "DEMO-CS404",
+  "academicYear": "2024-2025",
+  "branch": "CSE",
+  "semester": "S4",
+  "scheme": "Demonstration Scheme",
+  "description": "Introduction to software engineering principles, software development life cycles, requirements engineering, software design, testing and maintenance.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Software Engineering",
+      "description": "Demonstration module covering software crisis and related topics.",
+      "topics": [
+        "Software crisis",
+        "Engineering principles",
+        "Professional ethics"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Software Development Life Cycle Models",
+      "description": "Demonstration module covering waterfall and related topics.",
+      "topics": [
+        "Waterfall",
+        "Incremental",
+        "Spiral",
+        "Agile and Scrum"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Requirements Analysis and Specification",
+      "description": "Demonstration module covering elicitation and related topics.",
+      "topics": [
+        "Elicitation",
+        "SRS",
+        "Use cases",
+        "Validation"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Software Design and Testing",
+      "description": "Demonstration module covering design principles and related topics.",
+      "topics": [
+        "Design principles",
+        "UML overview",
+        "Testing levels and techniques"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Software Maintenance and Project Management",
+      "description": "Demonstration module covering maintenance types and related topics.",
+      "topics": [
+        "Maintenance types",
+        "Estimation",
+        "Scheduling",
+        "Risk",
+        "Configuration management"
+      ]
+    }
+  ]
+}

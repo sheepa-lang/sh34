@@ -1,0 +1,168 @@
+{
+  "subjectId": "2025-2026-cse-s4-os",
+  "demo": true,
+  "materials": [
+    {
+      "id": "syllabus-syllabus-pdf",
+      "title": "Demonstration Syllabus (PDF)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "pdf",
+      "path": "syllabus/syllabus.pdf",
+      "description": "Module-wise outline of this demonstration subject."
+    },
+    {
+      "id": "syllabus-syllabus-md",
+      "title": "Demonstration Syllabus (Markdown)",
+      "category": "syllabus",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "syllabus/syllabus.md",
+      "description": "Editable text version of the module outline."
+    },
+    {
+      "id": "modules-module-1-module-1-summary-md",
+      "title": "Module 1 Summary: Introduction to Operating Systems",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/module-1-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-2-module-2-summary-md",
+      "title": "Module 2 Summary: Processes and CPU Scheduling",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/module-2-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-3-module-3-summary-md",
+      "title": "Module 3 Summary: Process Synchronization and Deadlocks",
+      "category": "lecture-notes",
+      "moduleId": "module-3",
+      "fileType": "md",
+      "path": "modules/module-3/module-3-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-4-module-4-summary-md",
+      "title": "Module 4 Summary: Memory Management",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/module-4-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-5-module-5-summary-md",
+      "title": "Module 5 Summary: File Systems and Security",
+      "category": "lecture-notes",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "modules/module-5/module-5-summary.md",
+      "description": "Short summary of the topics covered in this module."
+    },
+    {
+      "id": "modules-module-1-operating-system-introduction-md",
+      "title": "Operating System Introduction",
+      "category": "lecture-notes",
+      "moduleId": "module-1",
+      "fileType": "md",
+      "path": "modules/module-1/operating-system-introduction.md",
+      "description": "Lecture note on what an OS does and the main OS types."
+    },
+    {
+      "id": "modules-module-2-process-management-md",
+      "title": "Process Management",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/process-management.md",
+      "description": "Process states, the PCB and context switching."
+    },
+    {
+      "id": "modules-module-2-cpu-scheduling-concepts-md",
+      "title": "CPU Scheduling Concepts",
+      "category": "lecture-notes",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "modules/module-2/cpu-scheduling-concepts.md",
+      "description": "Scheduling criteria and common algorithms."
+    },
+    {
+      "id": "modules-module-4-memory-management-md",
+      "title": "Memory Management",
+      "category": "lecture-notes",
+      "moduleId": "module-4",
+      "fileType": "md",
+      "path": "modules/module-4/memory-management.md",
+      "description": "Paging, segmentation and virtual memory basics."
+    },
+    {
+      "id": "question-papers-file-system-exercises-md",
+      "title": "File System Exercises",
+      "category": "internal-exams",
+      "moduleId": "module-5",
+      "fileType": "md",
+      "path": "question-papers/file-system-exercises.md",
+      "description": "Practice exercises on files, directories and allocation. No answer key."
+    },
+    {
+      "id": "sample-programs-fcfs-scheduling-py",
+      "title": "FCFS Scheduling Simulation",
+      "category": "sample-programs",
+      "moduleId": "module-2",
+      "fileType": "py",
+      "path": "sample-programs/fcfs-scheduling.py",
+      "description": "Computes waiting and turnaround times for First-Come-First-Served scheduling."
+    },
+    {
+      "id": "assignments-assignment-1-md",
+      "title": "Sample Assignment 1",
+      "category": "assignments",
+      "moduleId": "module-2",
+      "fileType": "md",
+      "path": "assignments/assignment-1.md",
+      "description": "Short written assignment on the first modules of Operating Systems."
+    },
+    {
+      "id": "question-papers-module-wise-practice-questions-md",
+      "title": "Module-wise Practice Questions",
+      "category": "internal-exams",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "question-papers/module-wise-practice-questions.md",
+      "description": "Generic practice questions for every module. No answer key."
+    },
+    {
+      "id": "lab-materials-lab-manual-md",
+      "title": "Lab Practice Guide",
+      "category": "lab-manuals",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "lab-materials/lab-manual.md",
+      "description": "Experiment outline and record format for Operating Systems."
+    },
+    {
+      "id": "references-reading-guide-md",
+      "title": "Reading Guide",
+      "category": "references",
+      "moduleId": null,
+      "fileType": "md",
+      "path": "references/reading-guide.md",
+      "description": "What to look for when choosing textbooks and online references."
+    },
+    {
+      "id": "additional-resources-topic-checklist-csv",
+      "title": "Topic Checklist (CSV)",
+      "category": "additional-resources",
+      "moduleId": null,
+      "fileType": "csv",
+      "path": "additional-resources/topic-checklist.csv",
+      "description": "Spreadsheet-friendly checklist to track revision progress."
+    }
+  ]
+}

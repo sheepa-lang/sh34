@@ -1,0 +1,20 @@
+topic,module,status,note
+"database concepts",1,not started,DEMONSTRATION MATERIAL
+"DBMS architecture",1,not started,DEMONSTRATION MATERIAL
+"data independence",1,not started,DEMONSTRATION MATERIAL
+"ER modelling basics",1,not started,DEMONSTRATION MATERIAL
+"relations and keys",2,not started,DEMONSTRATION MATERIAL
+"relational algebra",2,not started,DEMONSTRATION MATERIAL
+"DDL and DML",2,not started,DEMONSTRATION MATERIAL
+"joins and aggregates",2,not started,DEMONSTRATION MATERIAL
+"functional dependencies",3,not started,DEMONSTRATION MATERIAL
+"1NF, 2NF, 3NF and BCNF",3,not started,DEMONSTRATION MATERIAL
+"decomposition",3,not started,DEMONSTRATION MATERIAL
+"ACID properties",4,not started,DEMONSTRATION MATERIAL
+"schedules and serializability",4,not started,DEMONSTRATION MATERIAL
+"locking",4,not started,DEMONSTRATION MATERIAL
+"recovery",4,not started,DEMONSTRATION MATERIAL
+"access control",5,not started,DEMONSTRATION MATERIAL
+"SQL injection",5,not started,DEMONSTRATION MATERIAL
+"NoSQL overview",5,not started,DEMONSTRATION MATERIAL
+"distributed databases",5,not started,DEMONSTRATION MATERIAL

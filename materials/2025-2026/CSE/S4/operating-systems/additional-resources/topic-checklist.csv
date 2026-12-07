@@ -1,0 +1,21 @@
+topic,module,status,note
+"OS functions",1,not started,DEMONSTRATION MATERIAL
+"system calls",1,not started,DEMONSTRATION MATERIAL
+"kernel structure",1,not started,DEMONSTRATION MATERIAL
+"OS types",1,not started,DEMONSTRATION MATERIAL
+"process states",2,not started,DEMONSTRATION MATERIAL
+"threads",2,not started,DEMONSTRATION MATERIAL
+"scheduling algorithms",2,not started,DEMONSTRATION MATERIAL
+"critical section",3,not started,DEMONSTRATION MATERIAL
+"semaphores",3,not started,DEMONSTRATION MATERIAL
+"classic problems",3,not started,DEMONSTRATION MATERIAL
+"deadlock handling",3,not started,DEMONSTRATION MATERIAL
+"allocation",4,not started,DEMONSTRATION MATERIAL
+"paging",4,not started,DEMONSTRATION MATERIAL
+"segmentation",4,not started,DEMONSTRATION MATERIAL
+"virtual memory",4,not started,DEMONSTRATION MATERIAL
+"page replacement",4,not started,DEMONSTRATION MATERIAL
+"file concepts",5,not started,DEMONSTRATION MATERIAL
+"directory structure",5,not started,DEMONSTRATION MATERIAL
+"allocation methods",5,not started,DEMONSTRATION MATERIAL
+"protection and security",5,not started,DEMONSTRATION MATERIAL

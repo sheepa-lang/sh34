@@ -1,0 +1,22 @@
+topic,module,status,note
+"network types",1,not started,DEMONSTRATION MATERIAL
+"topologies",1,not started,DEMONSTRATION MATERIAL
+"layered models",1,not started,DEMONSTRATION MATERIAL
+"OSI and TCP/IP",1,not started,DEMONSTRATION MATERIAL
+"transmission media",2,not started,DEMONSTRATION MATERIAL
+"framing",2,not started,DEMONSTRATION MATERIAL
+"error detection",2,not started,DEMONSTRATION MATERIAL
+"MAC protocols",2,not started,DEMONSTRATION MATERIAL
+"Ethernet",2,not started,DEMONSTRATION MATERIAL
+"IP addressing",3,not started,DEMONSTRATION MATERIAL
+"subnetting",3,not started,DEMONSTRATION MATERIAL
+"routing algorithms",3,not started,DEMONSTRATION MATERIAL
+"ICMP",3,not started,DEMONSTRATION MATERIAL
+"TCP and UDP",4,not started,DEMONSTRATION MATERIAL
+"connection management",4,not started,DEMONSTRATION MATERIAL
+"flow and congestion control",4,not started,DEMONSTRATION MATERIAL
+"HTTP",5,not started,DEMONSTRATION MATERIAL
+"DNS",5,not started,DEMONSTRATION MATERIAL
+"email",5,not started,DEMONSTRATION MATERIAL
+"cryptography basics",5,not started,DEMONSTRATION MATERIAL
+"firewalls",5,not started,DEMONSTRATION MATERIAL

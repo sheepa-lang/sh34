@@ -1,0 +1,18 @@
+topic,module,status,note
+"ADTs",1,not started,DEMONSTRATION MATERIAL
+"classification",1,not started,DEMONSTRATION MATERIAL
+"time and space complexity basics",1,not started,DEMONSTRATION MATERIAL
+"array operations",2,not started,DEMONSTRATION MATERIAL
+"linked lists",2,not started,DEMONSTRATION MATERIAL
+"stack and queue implementations",2,not started,DEMONSTRATION MATERIAL
+"expression evaluation",2,not started,DEMONSTRATION MATERIAL
+"tree terminology",3,not started,DEMONSTRATION MATERIAL
+"traversals",3,not started,DEMONSTRATION MATERIAL
+"BST insert, search and delete",3,not started,DEMONSTRATION MATERIAL
+"graph representations",4,not started,DEMONSTRATION MATERIAL
+"BFS and DFS",4,not started,DEMONSTRATION MATERIAL
+"shortest paths",4,not started,DEMONSTRATION MATERIAL
+"spanning trees",4,not started,DEMONSTRATION MATERIAL
+"linear and binary search",5,not started,DEMONSTRATION MATERIAL
+"elementary and divide-and-conquer sorts",5,not started,DEMONSTRATION MATERIAL
+"asymptotic notation",5,not started,DEMONSTRATION MATERIAL

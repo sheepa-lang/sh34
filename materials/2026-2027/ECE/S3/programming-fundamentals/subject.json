@@ -1,0 +1,71 @@
+{
+  "id": "2026-2027-ece-s3-programming-fundamentals",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Programming Fundamentals",
+  "subjectCode": "DEMO-EC301",
+  "academicYear": "2026-2027",
+  "branch": "ECE",
+  "semester": "S3",
+  "scheme": "Demonstration Scheme",
+  "description": "Fundamental programming concepts for engineering students, emphasizing logical thinking, structured programming, problem-solving and practical coding.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Programming",
+      "description": "Demonstration module covering algorithms and related topics.",
+      "topics": [
+        "Algorithms",
+        "Flowcharts",
+        "Program structure",
+        "Compiling and running"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Data Types and Operators",
+      "description": "Demonstration module covering variables and related topics.",
+      "topics": [
+        "Variables",
+        "Constants",
+        "Operators",
+        "Expressions and precedence"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Conditional Statements and Loops",
+      "description": "Demonstration module covering if and switch and related topics.",
+      "topics": [
+        "If and switch",
+        "For, while and do-while",
+        "Nested loops"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Functions and Arrays",
+      "description": "Demonstration module covering functions and parameters and related topics.",
+      "topics": [
+        "Functions and parameters",
+        "Recursion basics",
+        "One- and two-dimensional arrays"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Problem Solving and Applications",
+      "description": "Demonstration module covering decomposing problems and related topics.",
+      "topics": [
+        "Decomposing problems",
+        "Engineering-style programs",
+        "Testing and debugging"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 907 >>
+stream
+BT
+/F1 16 Tf
+50 780 Td
+18 TL
+(Syllabus: Programming Fundamentals \(DEMO-EC301\)) Tj T*
+/F1 11 Tf
+(DEMONSTRATION MATERIAL - not an official or university-approved syllabus.) Tj T*
+() Tj T*
+(2026-2027 | ECE | S3 | Demonstration Scheme) Tj T*
+() Tj T*
+(Module 1: Introduction to Programming) Tj T*
+(   Topics: algorithms, flowcharts, program structure, compiling and running.) Tj T*
+(Module 2: Data Types and Operators) Tj T*
+(   Topics: variables, constants, operators, expressions and precedence.) Tj T*
+(Module 3: Conditional Statements and Loops) Tj T*
+(   Topics: if and switch, for, while and do-while, nested loops.) Tj T*
+(Module 4: Functions and Arrays) Tj T*
+(   Topics: functions and parameters, recursion basics, one- and two-dimensional arrays.) Tj T*
+(Module 5: Problem Solving and Applications) Tj T*
+(   Topics: decomposing problems, engineering-style programs, testing and debugging.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1269
+%%EOF

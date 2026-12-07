@@ -1,0 +1,74 @@
+{
+  "id": "2025-2026-cse-s4-os",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Operating Systems",
+  "subjectCode": "DEMO-CS402",
+  "academicYear": "2025-2026",
+  "branch": "CSE",
+  "semester": "S4",
+  "scheme": "Demonstration Scheme",
+  "description": "An introduction to operating system concepts, processes, threads, CPU scheduling, synchronization, memory management, file systems and security.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Operating Systems",
+      "description": "Demonstration module covering OS functions and related topics.",
+      "topics": [
+        "OS functions",
+        "System calls",
+        "Kernel structure",
+        "OS types"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Processes and CPU Scheduling",
+      "description": "Demonstration module covering process states and related topics.",
+      "topics": [
+        "Process states",
+        "Threads",
+        "Scheduling algorithms"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Process Synchronization and Deadlocks",
+      "description": "Demonstration module covering critical section and related topics.",
+      "topics": [
+        "Critical section",
+        "Semaphores",
+        "Classic problems",
+        "Deadlock handling"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Memory Management",
+      "description": "Demonstration module covering allocation and related topics.",
+      "topics": [
+        "Allocation",
+        "Paging",
+        "Segmentation",
+        "Virtual memory",
+        "Page replacement"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "File Systems and Security",
+      "description": "Demonstration module covering file concepts and related topics.",
+      "topics": [
+        "File concepts",
+        "Directory structure",
+        "Allocation methods",
+        "Protection and security"
+      ]
+    }
+  ]
+}

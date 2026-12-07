@@ -1,0 +1,85 @@
+{
+  "notice": "Demonstration data only. Edit this file to add, remove or rename subjects.",
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s5-dbms",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-CS501",
+      "folder": "2026-2027/CSE/S5/database-management-systems",
+      "demo": true
+    },
+    {
+      "id": "2026-2027-cse-s3-dsa",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Data Structures and Algorithms",
+      "subjectCode": "DEMO-CS303",
+      "folder": "2026-2027/CSE/S3/data-structures-and-algorithms",
+      "demo": true
+    },
+    {
+      "id": "2026-2027-cse-s3-python",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Python Programming",
+      "subjectCode": "DEMO-CS305",
+      "folder": "2026-2027/CSE/S3/python-programming",
+      "demo": true
+    },
+    {
+      "id": "2026-2027-ece-s3-programming-fundamentals",
+      "academicYear": "2026-2027",
+      "branch": "ECE",
+      "semester": "S3",
+      "subjectName": "Programming Fundamentals",
+      "subjectCode": "DEMO-EC301",
+      "folder": "2026-2027/ECE/S3/programming-fundamentals",
+      "demo": true
+    },
+    {
+      "id": "2025-2026-cse-s4-os",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S4",
+      "subjectName": "Operating Systems",
+      "subjectCode": "DEMO-CS402",
+      "folder": "2025-2026/CSE/S4/operating-systems",
+      "demo": true
+    },
+    {
+      "id": "2025-2026-cse-s5-cn",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Computer Networks",
+      "subjectCode": "DEMO-CS503",
+      "folder": "2025-2026/CSE/S5/computer-networks",
+      "demo": true
+    },
+    {
+      "id": "2024-2025-cse-s4-se",
+      "academicYear": "2024-2025",
+      "branch": "CSE",
+      "semester": "S4",
+      "subjectName": "Software Engineering",
+      "subjectCode": "DEMO-CS404",
+      "folder": "2024-2025/CSE/S4/software-engineering",
+      "demo": true
+    },
+    {
+      "id": "2024-2025-ece-s5-cp",
+      "academicYear": "2024-2025",
+      "branch": "ECE",
+      "semester": "S5",
+      "subjectName": "Computer Programming",
+      "subjectCode": "DEMO-EC502",
+      "folder": "2024-2025/ECE/S5/computer-programming",
+      "demo": true
+    }
+  ]
+}

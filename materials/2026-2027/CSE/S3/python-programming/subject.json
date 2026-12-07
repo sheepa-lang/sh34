@@ -1,0 +1,75 @@
+{
+  "id": "2026-2027-cse-s3-python",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Python Programming",
+  "subjectCode": "DEMO-CS305",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "Demonstration Scheme",
+  "description": "An introduction to programming using Python, covering programming fundamentals, control structures, functions, collections, object-oriented programming and file handling.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Introduction to Python Programming",
+      "description": "Demonstration module covering installing and running Python and related topics.",
+      "topics": [
+        "Installing and running Python",
+        "Syntax",
+        "Variables",
+        "Data types",
+        "Input and output"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Control Structures and Functions",
+      "description": "Demonstration module covering conditions and related topics.",
+      "topics": [
+        "Conditions",
+        "Loops",
+        "Defining functions",
+        "Arguments and return values"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Lists, Tuples, Sets and Dictionaries",
+      "description": "Demonstration module covering built-in collections and related topics.",
+      "topics": [
+        "Built-in collections",
+        "Slicing",
+        "Comprehensions",
+        "Choosing the right collection"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Object-Oriented Programming",
+      "description": "Demonstration module covering classes and objects and related topics.",
+      "topics": [
+        "Classes and objects",
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "File Handling and Python Applications",
+      "description": "Demonstration module covering reading and writing files and related topics.",
+      "topics": [
+        "Reading and writing files",
+        "Exceptions",
+        "Modules",
+        "A small application"
+      ]
+    }
+  ]
+}

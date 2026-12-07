@@ -1,0 +1,22 @@
+topic,module,status,note
+"installing and running Python",1,not started,DEMONSTRATION MATERIAL
+"syntax",1,not started,DEMONSTRATION MATERIAL
+"variables",1,not started,DEMONSTRATION MATERIAL
+"data types",1,not started,DEMONSTRATION MATERIAL
+"input and output",1,not started,DEMONSTRATION MATERIAL
+"conditions",2,not started,DEMONSTRATION MATERIAL
+"loops",2,not started,DEMONSTRATION MATERIAL
+"defining functions",2,not started,DEMONSTRATION MATERIAL
+"arguments and return values",2,not started,DEMONSTRATION MATERIAL
+"built-in collections",3,not started,DEMONSTRATION MATERIAL
+"slicing",3,not started,DEMONSTRATION MATERIAL
+"comprehensions",3,not started,DEMONSTRATION MATERIAL
+"choosing the right collection",3,not started,DEMONSTRATION MATERIAL
+"classes and objects",4,not started,DEMONSTRATION MATERIAL
+"encapsulation",4,not started,DEMONSTRATION MATERIAL
+"inheritance",4,not started,DEMONSTRATION MATERIAL
+"polymorphism",4,not started,DEMONSTRATION MATERIAL
+"reading and writing files",5,not started,DEMONSTRATION MATERIAL
+"exceptions",5,not started,DEMONSTRATION MATERIAL
+"modules",5,not started,DEMONSTRATION MATERIAL
+"a small application",5,not started,DEMONSTRATION MATERIAL

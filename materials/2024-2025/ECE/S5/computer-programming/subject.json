@@ -1,0 +1,72 @@
+{
+  "id": "2024-2025-ece-s5-cp",
+  "demo": true,
+  "notice": "Demonstration record. Not an official VJCET subject or university-approved syllabus.",
+  "subjectName": "Computer Programming",
+  "subjectCode": "DEMO-EC502",
+  "academicYear": "2024-2025",
+  "branch": "ECE",
+  "semester": "S5",
+  "scheme": "Demonstration Scheme",
+  "description": "Fundamental programming concepts, algorithms, structured programming, functions, arrays and practical programming applications.",
+  "modules": [
+    {
+      "id": "module-1",
+      "number": 1,
+      "title": "Programming Fundamentals",
+      "description": "Demonstration module covering algorithms and related topics.",
+      "topics": [
+        "Algorithms",
+        "Program structure",
+        "Compiling",
+        "Basic input and output"
+      ]
+    },
+    {
+      "id": "module-2",
+      "number": 2,
+      "title": "Control Structures",
+      "description": "Demonstration module covering decisions and related topics.",
+      "topics": [
+        "Decisions",
+        "Loops",
+        "Nested control",
+        "Break and continue"
+      ]
+    },
+    {
+      "id": "module-3",
+      "number": 3,
+      "title": "Functions and Modular Programming",
+      "description": "Demonstration module covering functions and related topics.",
+      "topics": [
+        "Functions",
+        "Parameters",
+        "Recursion",
+        "Splitting programs into modules"
+      ]
+    },
+    {
+      "id": "module-4",
+      "number": 4,
+      "title": "Arrays and Strings",
+      "description": "Demonstration module covering arrays and related topics.",
+      "topics": [
+        "Arrays",
+        "Two-dimensional arrays",
+        "Strings and string functions"
+      ]
+    },
+    {
+      "id": "module-5",
+      "number": 5,
+      "title": "Practical Programming Applications",
+      "description": "Demonstration module covering mini-projects and related topics.",
+      "topics": [
+        "Mini-projects",
+        "Debugging",
+        "Testing with sample data"
+      ]
+    }
+  ]
+}
